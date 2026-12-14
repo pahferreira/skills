@@ -8,6 +8,7 @@
   "skills": [
     "./skills/engineering/pr",
     "./skills/engineering/bug-hunt",
-    "./skills/engineering/qa-plan"
+    "./skills/engineering/qa-plan",
+    "./skills/engineering/onboarding-repo"
   ]
 }
