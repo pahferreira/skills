@@ -1,5 +1,17 @@
 # pahferreira-skills
 
+## 1.3.0
+
+### Minor Changes
+
+- [#12](https://github.com/pahferreira/skills/pull/12) [`d642f60`](https://github.com/pahferreira/skills/commit/d642f60846eb2ccb1f55b8841eb8da3cb0904b9b) Thanks [@pahferreira](https://github.com/pahferreira)! - add code-review skill
+
+- [#11](https://github.com/pahferreira/skills/pull/11) [`2d08ac1`](https://github.com/pahferreira/skills/commit/2d08ac1291d1f8e0a4c15dbf72dab6ac68cfafc0) Thanks [@pahferreira](https://github.com/pahferreira)! - add onboarding-repo skill
+
+### Patch Changes
+
+- [#10](https://github.com/pahferreira/skills/pull/10) [`d72771d`](https://github.com/pahferreira/skills/commit/d72771d1e133a6ceab4ca0ce19ac613981abf5f4) Thanks [@pahferreira](https://github.com/pahferreira)! - declare Pi package manifest and `pi-package` keyword; add README
+
 ## 1.2.0
 
 ### Minor Changes
